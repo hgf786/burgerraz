@@ -1,0 +1,8 @@
+body{
+max-width: 1062px;
+width: 100%;
+margin: auto;
+background: url("background.jpg") no-repeat center;
+height: 100%;
+color: #fff;
+}
